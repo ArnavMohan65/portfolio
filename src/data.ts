@@ -2,7 +2,7 @@ export const profile = {
   name: 'Arnav Mohan',
   headline: 'Software engineer building data pipelines, backend services and AI agents.',
   intro:
-    'I’m an analyst at Deloitte USI in Hyderabad, where I build real-time data pipelines in Python on Google Cloud. Outside work, I build AI agents and enter hackathons.',
+    'I’m an Analyst (Software Engineer - 1) at Deloitte USI in Hyderabad, where I build real-time data pipelines in Python on Google Cloud. Outside work, I build AI agents and enter hackathons.',
   email: 'arnavmohan45678@gmail.com',
   github: 'https://github.com/ArnavMohan65',
   linkedin: 'https://www.linkedin.com/in/arnavmohan65/',
