@@ -20,7 +20,7 @@ export interface Job {
 export const experience: Job[] = [
   {
     company: 'Deloitte USI',
-    role: 'Analyst (previously intern, Jan 2026 – Jul 2026)',
+    role: 'Analyst (Software Engineer - 1), previously intern Jan 2026 – Jul 2026',
     period: 'Jul 2026 – Present',
     location: 'Hyderabad',
     points: [
