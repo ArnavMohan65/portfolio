@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    { "source": "/projects/:slug*", "destination": "/#projects", "permanent": false },
+    { "source": "/experience", "destination": "/#experience", "permanent": false },
+    { "source": "/skills", "destination": "/#skills", "permanent": false },
+    { "source": "/contact", "destination": "/#contact", "permanent": false },
+    { "source": "/about", "destination": "/", "permanent": false },
+    { "source": "/resume", "destination": "/Arnav_Mohan_Resume.pdf", "permanent": false }
+  ]
+}
